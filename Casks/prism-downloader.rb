@@ -1,6 +1,6 @@
 cask "prism-downloader" do
-  version "2.7.0"
-  sha256 "aff5c063ac0efe968df8c3de70ffc78304729123ba750db8ab590d5aba59e715"
+  version "2.7.1"
+  sha256 "7cb4f0ce782b4888ccd3a241ed845643507e44f26d754f9a27cb7a326c2babaf"
 
   url "https://github.com/rajatraina747/prism/releases/download/v#{version}/Prism_#{version}_aarch64.dmg"
   name "Prism"
