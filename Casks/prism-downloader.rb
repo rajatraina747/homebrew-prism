@@ -1,6 +1,6 @@
 cask "prism-downloader" do
-  version "2.8.1"
-  sha256 "f259f9e78dbc0e6d6a5ec46eabd2aee2d85e253186824737801d3ff7fe4a6e3f"
+  version "2.9.0"
+  sha256 "d650bbd7bc11826be14240b9b47c47cddc3d5d6a659bc468560224fcd8da4049"
 
   url "https://github.com/rajatraina747/prism/releases/download/v#{version}/Prism_#{version}_aarch64.dmg"
   name "Prism"
@@ -14,7 +14,7 @@ cask "prism-downloader" do
 
   # Prism updates itself (Settings → Updates), so `brew upgrade` leaves it be.
   auto_updates true
-  depends_on :macos
+  depends_on macos: :ventura
   depends_on arch: :arm64
 
   app "Prism.app"
