@@ -15,7 +15,7 @@ brew install --cask rajatraina747/prism/prism-downloader
 brew upgrade --cask rajatraina747/prism/prism-downloader
 ```
 
-Prism can also update itself from **Settings → Updates**.
+Prism can also update itself from **Settings → General → Updates**.
 
 ### Why the name isn't just `prism`
 
